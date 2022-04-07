@@ -12,3 +12,5 @@
 ### [ToDo list](https://github.com/users/staahl2468/projects/1/views/1)
 
 ### [Planlægning af projekter](https://github.com/staahl2468/Studieteknik/wiki/Planl%C3%A6gning-af-projekter)
+
+### [Use Case](https://github.com/staahl2468/Studieteknik/blob/main/UseCase.PNG)
