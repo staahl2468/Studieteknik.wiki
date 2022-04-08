@@ -14,3 +14,5 @@
 ### [Planlægning af projekter](https://github.com/staahl2468/Studieteknik/wiki/Planl%C3%A6gning-af-projekter)
 
 ### [Use Case](https://github.com/staahl2468/Studieteknik/blob/main/UseCase.PNG)
+
+### [Design](https://github.com/staahl2468/Studieteknik/tree/main/Design%20H1)
